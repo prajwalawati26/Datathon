@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#1B4332"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F8F4"
+textColor = "#1B2A22"
+font = "sans serif"
+
+[server]
+port = 8504
+headless = true
+maxUploadSize = 50
